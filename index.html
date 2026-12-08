@@ -464,6 +464,15 @@ body { font-family: 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #fff
   .wm-modal { padding: 24px 18px; }
   .wm-row2 { grid-template-columns: 1fr; }
 }
+.compare-table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+.compare-table th, .compare-table td { border: 1px solid #E0E6F0; padding: 12px 14px; font-size: 13.5px; text-align: center; }
+.compare-table th { background: #F0F6FF; color: #0D2B6B; font-weight: 700; }
+.compare-table tr th:first-child { background: #fff; color: #555; font-weight: 600; text-align: left; }
+.compare-note { font-size: 13px; color: #777; margin-top: 14px; line-height: 1.8; }
+@media (max-width: 600px) {
+  .compare-table { font-size: 12px; }
+  .compare-table th, .compare-table td { padding: 8px 6px; }
+}
 </style>
 </head>
 <body>
@@ -921,6 +930,21 @@ body { font-family: 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #fff
       <div class="feature-text">매 수업 후 학습 기록과 월간 리포트를 통해 학부모님께 진도와 성취도를 투명하게 피드백하고 공유합니다.</div>
     </div>
   </div>
+</section>
+
+<section class="section">
+  <div class="accent-line"></div>
+  <h2 class="section-title">1:1 과외 · 학원 · 인강, 무엇이 다를까요</h2>
+  <div class="section-sub">학생 상황에 따라 맞는 방식이 다릅니다. 솔직한 비교로 선택에 참고하세요</div>
+  <table class="compare-table">
+    <tr><th></th><th>1:1 과외</th><th>학원</th><th>인강</th></tr>
+    <tr><th>맞춤 진도</th><td>학생 수준에 맞춰 즉시 조정</td><td>반 편성 기준으로 진행</td><td>정해진 커리큘럼 그대로</td></tr>
+    <tr><th>질문·피드백</th><td>수업 중 바로 질문·확인</td><td>쉬는 시간이나 개별 질문</td><td>질문이 어려움(게시판 중심)</td></tr>
+    <tr><th>이동 시간</th><td>방문 시 없음, 화상도 선택 가능</td><td>학원까지 이동 필요</td><td>없음</td></tr>
+    <tr><th>또래와의 자극</th><td>상대적으로 적음</td><td>경쟁·분위기 형성에 유리</td><td>없음</td></tr>
+    <tr><th>비용</th><td>1:1인 만큼 비교적 높은 편</td><td>인원이 나뉘어 상대적으로 낮음</td><td>가장 저렴한 편</td></tr>
+  </table>
+  <div class="compare-note">정답은 없습니다 — 취약 단원을 집중적으로 빠르게 채우고 싶다면 1:1 과외가, 또래와 함께 공부하는 분위기가 필요하다면 학원이, 이미 자기주도학습이 잘 되는 학생이라면 인강이 더 잘 맞을 수 있습니다.</div>
 </section>
 
 <section class="section" id="teachers">
