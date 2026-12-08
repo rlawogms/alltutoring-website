@@ -152,6 +152,17 @@ body { font-family: 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #fff
   .footer { padding: 32px 20px; }
   .stats-bar { grid-template-columns: repeat(2, 1fr); }
 }
+.tuition-mini-title { font-size: 14.5px; font-weight: 700; color: #0D2B6B; margin: 18px 0 6px; }
+.tuition-mini { width: 100%; border-collapse: collapse; margin-top: 4px; }
+.tuition-mini th, .tuition-mini td { border: 1px solid #E0E6F0; padding: 10px 8px; font-size: 12.5px; text-align: center; }
+.tuition-mini th { background: #F0F6FF; color: #0D2B6B; font-weight: 700; }
+.tuition-mini td strong { display: block; font-size: 14px; color: #1a1a1a; }
+.tuition-mini-sub { display: block; font-size: 11px; color: #999; margin-top: 2px; }
+.tuition-mini-note { font-size: 11.5px; color: #999; margin-top: 8px; line-height: 1.7; }
+@media (max-width: 600px) {
+  .tuition-mini { font-size: 11px; }
+  .tuition-mini th, .tuition-mini td { padding: 6px 4px; }
+}
 </style>
 </head>
 <body>
@@ -196,6 +207,17 @@ body { font-family: 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #fff
     <p><strong>지역</strong> 광주 광산구 전 지역에서 매칭 가능하며, 비대면 화상 수업은 지역에 상관없이 동일하게 진행됩니다.</p>
     <p><strong>과목</strong> 국어·영어·수학·과학·사회 전 과목을 일대일로 맞춤 지도합니다.</p>
     <p><strong>수업료</strong> 비대면 화상 수업은 시간당 29,500원~41,000원, 대면 방문 수업은 시간당 32,000원~47,000원입니다.</p>
+  <h3 class="tuition-mini-title">학년별 시간당·월간 수업료</h3>
+  <p class="tuition-mini-note">각 칸의 첫 금액은 시간당 단가, 월 금액은 주 2회·회당 90분·4주 기준입니다.</p>
+  <table class="tuition-mini">
+    <tr><th>학년</th><th>방문과외</th><th>화상과외</th><th>프리미엄 화상</th></tr>
+    <tr><th>초등</th><td><strong>32,000원</strong><span class="tuition-mini-sub">월 384,000원</span></td><td><strong>29,500원</strong><span class="tuition-mini-sub">월 354,000원</span></td><td><strong>40,000원</strong><span class="tuition-mini-sub">월 480,000원</span></td></tr>
+    <tr><th>중등</th><td><strong>37,000원</strong><span class="tuition-mini-sub">월 444,000원</span></td><td><strong>33,500원</strong><span class="tuition-mini-sub">월 402,000원</span></td><td><strong>45,000원</strong><span class="tuition-mini-sub">월 540,000원</span></td></tr>
+    <tr><th>고1·고2</th><td><strong>42,000원</strong><span class="tuition-mini-sub">월 504,000원</span></td><td><strong>38,500원</strong><span class="tuition-mini-sub">월 462,000원</span></td><td><strong>50,000원</strong><span class="tuition-mini-sub">월 600,000원</span></td></tr>
+    <tr><th>고3·성인</th><td><strong>47,000원</strong><span class="tuition-mini-sub">월 564,000원</span></td><td><strong>41,000원</strong><span class="tuition-mini-sub">월 492,000원</span></td><td><strong>55,000원</strong><span class="tuition-mini-sub">월 660,000원</span></td></tr>
+  </table>
+  <p class="tuition-mini-note">월 수업료 = 시간당 단가 × 주당 횟수 × 회당 시간 × 4주. 프리미엄은 화상 전용이며, 교재비·보강·환불 및 세부 이용 조건은 상담에서 확인합니다. 선택 가능한 조합은 계산 예시이지 실제 예약 가능 여부를 뜻하지 않습니다.</p>
+
   </div>
 </section>
 
